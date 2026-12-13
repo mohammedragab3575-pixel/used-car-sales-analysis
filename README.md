@@ -9,9 +9,16 @@ The business buys used cars, lists them, and waits. About one in five cars ever 
 | File | What it is |
 | --- | --- |
 | `used_car_sales_analysis.ipynb` | The full notebook: exploration, cleaning, analysis and the 10 plots |
-| `plots/01_inventory_flow.png` | Cars bought vs sold per year, with cumulative stock still sitting on the lot |
-| `plots/05_loss_rate_by_discount_band.png` | Share of sales at a loss, grouped by how far the sale price sat below the listing price |
-| `plots/08_days_to_sell.png` | Distribution of days from purchase to sale, with the median marked |
+| `plots/54-01_inventory_flow.png` | Cars bought versus sold per year, with the stock still held |
+| `plots/55-02_sold_rate_by_purchase_year.png` | Share of cars sold, grouped by purchase year |
+| `plots/56-03_sold_rate_by_car_type.png` | Share of cars sold, grouped by car type |
+| `plots/57-04_discount_vs_profit.png` | Discount versus profit per sale, correlation -0.88 |
+| `plots/58-05_loss_rate_by_discount_band.png` | Loss rate by discount band, from 0% under a 5% discount to 91.8% above 20% |
+| `plots/59-06_purchase_cost_sold_vs_unsold.png` | Purchase cost of sold versus unsold cars |
+| `plots/60-07_margin_of_sold_cars.png` | Margin of sold cars |
+| `plots/61-08_days_to_sell.png` | Days to sell, median 681 against a mean of 931 |
+| `plots/62-09_loss_rate_by_car_type.png` | Loss rate by car type, sold cars only |
+| `plots/63-10_where_gross_profit_goes.png` | Where the gross profit goes: gross profit, commission paid, net for the shop |
 
 The notebook generates all ten plots into `plots/` when you run it.
 
