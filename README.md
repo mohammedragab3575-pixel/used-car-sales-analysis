@@ -8,7 +8,7 @@ The business buys used cars, lists them, and waits. About one in five cars ever 
 
 | File | What it is |
 | --- | --- |
-| `used_car_sales_cleaning.ipynb` | The full notebook: exploration, cleaning, analysis and the 10 plots |
+| `used_car_sales_analysis.ipynb` | The full notebook: exploration, cleaning, analysis and the 10 plots |
 | `plots/01_inventory_flow.png` | Cars bought vs sold per year, with cumulative stock still sitting on the lot |
 | `plots/05_loss_rate_by_discount_band.png` | Share of sales at a loss, grouped by how far the sale price sat below the listing price |
 | `plots/08_days_to_sell.png` | Distribution of days from purchase to sale, with the median marked |
@@ -19,7 +19,7 @@ The notebook generates all ten plots into `plots/` when you run it.
 
 10,000 rows, one per car, with the purchase date and price, the listing price, the sale status, the sold date and price where a sale happened, the sales agent, and attributes of the car (manufacturer, type, colour, gearbox, energy, mileage, manufactured year).
 
-The raw file is not included in this repo. The notebook reads it as `used_car_sales.csv` from the same folder, so drop the file next to the notebook before running it.
+The raw file is included at `used_car_sales.csv`. The notebook reads it from the same folder.
 
 ## Cleaning
 
@@ -53,7 +53,7 @@ After cleaning the notebook writes `used_car_sales_clean.csv` next to itself (al
 python -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install pandas numpy matplotlib jupyter
-jupyter lab used_car_sales_cleaning.ipynb
+jupyter lab used_car_sales_analysis.ipynb
 ```
 
-Put `used_car_sales.csv` in the repo folder first. The notebook runs top to bottom; section 4 writes the plots to `plots/`. Requires Python 3.9 or newer.
+The notebook reads `used_car_sales.csv` from the same folder and runs top to bottom; section 4 writes the plots to `plots/`. Requires Python 3.9 or newer.
